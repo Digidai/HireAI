@@ -89,7 +89,7 @@ This section is a structured checklist based on the directory tags and era. It d
 - [Bland AI (HR)]({{ site.baseurl }}/bland-ai-hr-analysis/) — AI phone calling platform for HR enabling automated candidate screening calls, interview scheduling, and follow-up conversations. (Shared: Conversational AI, Automation) · [Visit Website](https://www.bland.ai/)
 - [Drata (HR Compliance)]({{ site.baseurl }}/drata-hr-compliance-analysis/) — Compliance automation platform helping HR teams maintain SOC 2, ISO 27001, and GDPR compliance with continuous monitoring. (Shared: Enterprise, Automation) · [Visit Website](https://drata.com/)
 - [Hopward]({{ site.baseurl }}/hopward-analysis/) — The Hopward address on visage.jobs now presents Visage, which sources, screens, and shortlists candidates inside an ATS. (Shared: AI Assistant, Automation) · [Visit Website](https://www.visage.jobs/hopward)
-- [Humanly]({{ site.baseurl }}/humanly-analysis/) — Conversational AI recruiting assistant with interview scheduling and candidate screening automation. (Shared: Conversational AI, Automation) · [Visit Website](https://www.humanly.io/)
+- [HRBridge]({{ site.baseurl }}/hrbridge-analysis/) — AI recruiting service for Amazon Delivery Service Partners that contacts and screens driver applicants by phone and SMS. (Shared: Conversational AI, Automation) · [Visit Website](https://hrbridge.app/)
 
 ## How To Improve This Article
 

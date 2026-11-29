@@ -89,7 +89,7 @@ This section is a structured checklist based on the directory tags and era. It d
 - [Bland AI (HR)]({{ site.baseurl }}/bland-ai-hr-analysis/) — AI phone calling platform for HR enabling automated candidate screening calls, interview scheduling, and follow-up conversations. (Shared: Conversational AI, Automation) · [Visit Website](https://www.bland.ai/)
 - [Checkr]({{ site.baseurl }}/checkr-analysis/) — AI-powered background check platform using machine learning to speed up screening while maintaining compliance. (Shared: Screening, Automation) · [Visit Website](https://checkr.com/)
 - [Hireeazy]({{ site.baseurl }}/hireeazy-analysis/) — AI-powered interview assessment platform with automated evaluation and candidate ranking capabilities. (Shared: Assessment, Automation) · [Visit Website](https://hireeazy.com/)
-- [Humanly]({{ site.baseurl }}/humanly-analysis/) — Conversational AI recruiting assistant with interview scheduling and candidate screening automation. (Shared: Conversational AI, Automation) · [Visit Website](https://www.humanly.io/)
+- [HRBridge]({{ site.baseurl }}/hrbridge-analysis/) — AI recruiting service for Amazon Delivery Service Partners that contacts and screens driver applicants by phone and SMS. (Shared: Conversational AI, Automation) · [Visit Website](https://hrbridge.app/)
 
 ## How To Improve This Article
 

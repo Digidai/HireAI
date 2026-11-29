@@ -85,11 +85,11 @@ This section is a structured checklist based on the directory tags and era. It d
 ## Alternatives & Related Products
 
 - [Brazen]({{ site.baseurl }}/brazen-analysis/) — Virtual recruiting events platform with AI-powered chat and candidate engagement tools. (Shared: Chatbot, AI) · [Visit Website](https://www.brazenconnect.com/)
+- [HRBridge]({{ site.baseurl }}/hrbridge-analysis/) — AI recruiting service for Amazon Delivery Service Partners that contacts and screens driver applicants by phone and SMS. (Shared: AI, Conversational AI) · [Visit Website](https://hrbridge.app/)
 - [Humanly]({{ site.baseurl }}/humanly-analysis/) — Conversational AI recruiting assistant with interview scheduling and candidate screening automation. (Shared: Conversational AI, Chatbot) · [Visit Website](https://www.humanly.io/)
 - [Maki]({{ site.baseurl }}/makipeople-analysis/) — Maki, at makipeople.com, is a conversational hiring product. The public site title no longer uses the MakiPeople name. (Shared: Conversational AI, Chatbot) · [Visit Website](https://www.makipeople.com/)
 - [Mya Systems]({{ site.baseurl }}/mya-systems-analysis/) — mya.com now opens The Stepstone Group. That address did not publish a separate Mya product page on 28 September 2026. (Shared: Conversational AI, Chatbot) · [Visit Website](https://www.thestepstonegroup.com/english/)
 - [Wade & Wendy]({{ site.baseurl }}/wade-wendy-analysis/) — Conversational AI platform offering personalized candidate engagement and employee career guidance through AI avatars. (Shared: Conversational AI, Chatbot) · [Visit Website](https://www.wadeandwendy.ai/)
-- [XOR]({{ site.baseurl }}/xor-analysis/) — Conversational AI recruiting assistant for automated candidate screening and engagement. (Shared: Conversational AI, Chatbot) · [Visit Website](https://www.xor.ai/)
 
 ## How To Improve This Article
 

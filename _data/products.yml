@@ -1002,6 +1002,14 @@
     - Conversational AI
     - Chatbot
     - Automation
+  - name: HRBridge
+    url: https://hrbridge.app/
+    analysis: _analyses/hrbridge-analysis.md
+    description: AI recruiting service for Amazon Delivery Service Partners that contacts and screens driver applicants by phone and SMS.
+    tags:
+    - AI
+    - Conversational AI
+    - Automation
   - name: Findem
     url: https://www.findem.ai/
     analysis: _analyses/findem-analysis.md

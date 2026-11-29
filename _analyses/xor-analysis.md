@@ -82,7 +82,7 @@ This section is a structured checklist based on the directory tags and era. It d
 - [Mya Systems]({{ site.baseurl }}/mya-systems-analysis/) — mya.com now opens The Stepstone Group. That address did not publish a separate Mya product page on 28 September 2026. (Shared: Conversational AI, Chatbot, Automation) · [Visit Website](https://www.thestepstonegroup.com/english/)
 - [AllyO]({{ site.baseurl }}/allyo-analysis/) — AllyO's former site now opens HireVue's candidate engagement tools for text recruiting and scheduling. (Shared: Conversational AI, Automation) · [Visit Website](https://www.hirevue.com/platform/candidate-engagement-tools)
 - [Bland AI (HR)]({{ site.baseurl }}/bland-ai-hr-analysis/) — AI phone calling platform for HR enabling automated candidate screening calls, interview scheduling, and follow-up conversations. (Shared: Conversational AI, Automation) · [Visit Website](https://www.bland.ai/)
-- [Iris by Qureos]({{ site.baseurl }}/iris-analysis/) — Revolutionary AI recruiter agent that sources, screens, and engages candidates 24/7 with human-like conversations and autonomous decision-making. (Shared: Conversational AI, Automation) · [Visit Website](https://www.qureos.com/iris)
+- [HRBridge]({{ site.baseurl }}/hrbridge-analysis/) — AI recruiting service for Amazon Delivery Service Partners that contacts and screens driver applicants by phone and SMS. (Shared: Conversational AI, Automation) · [Visit Website](https://hrbridge.app/)
 
 ## How To Improve This Article
 
