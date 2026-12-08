@@ -1060,6 +1060,14 @@
     - AI
     - Note-taking
     - Automation
+  - name: Graviola
+    url: https://graviola.dev/
+    analysis: _analyses/graviola-analysis.md
+    description: Hosted people search and contact-data workspace for recruiting and B2B prospecting, with candidate projects, shortlists, and authorized outreach through MCP and REST API.
+    tags:
+    - AI
+    - Sourcing
+    - Automation
   - name: Juicebox (PeopleGPT)
     url: https://juicebox.ai/
     analysis: _analyses/juicebox-peoplegpt-analysis.md
